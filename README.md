@@ -5,8 +5,8 @@
 [![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0/oyenn86/monday-ate-my-alarm-excuse/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0)
 
 A tiny agent that writes exactly one funny excuse line for a Monday morning
-disaster — alarm eaten, keys hidden in yesterday's coat, dignity in Monday's
-custody — to `/output/entry.txt`, within the 160-character gate.
+disaster — alarm eaten, keys hidden in yesterday's coat, and Monday holding
+custody on weekdays — to `/output/entry.txt`, within the 160-character gate.
 
 ## Run it
 
