@@ -9,7 +9,7 @@ import os
 
 LINE = (
     "Sorry I'm late — Monday ate my 6 a.m. alarm, hid my keys in "
-    "yesterday's coat, and dressed me like it won custody of me."
+    "yesterday's coat, and now has custody of me on weekdays."
 )
 
 
